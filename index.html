@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <header class="header">
+        <input id="inputfild" type="text" placeholder="Search">
+        <button onclick="handelSearch()" id="searchbtn">Search</button>
+    </header>
+    <main class="maincontainer">
+        <section id="alldataContainer" class="section1">
+             
+        </section>
+        <section class="section2">
+          <div class="SUBsection2">
+             <h3>Total Card: <span id="count"></span></h3>
+           <div class="cardData">
+            <h5>SL</h5>
+            <h5>Img</h5>
+            <h5>Name</h5>
+           </div>
+          </div>
+           <hr>
+           <div id="addcetegory"></div>
+        </section>
+
+</main>
+
+<section> <!-- model add the website -->
+           <!-- Button trigger modal -->
+
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Card Modal </h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div id="modelmin" class="modal-body">
+        ...
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        
+      </div>
+    </div>
+  </div>
+</div>
+
+</section>
+
+    <!-- javascript file add link -->
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+     <script src="./java.js"></script>
+</body>
+</html>
